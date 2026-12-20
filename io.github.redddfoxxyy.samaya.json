@@ -1,7 +1,7 @@
 {
   "id": "io.github.redddfoxxyy.samaya",
   "runtime": "org.gnome.Platform",
-  "runtime-version": "50",
+  "runtime-version": "51",
   "sdk": "org.gnome.Sdk",
   "command": "samaya",
   "finish-args": [
@@ -44,8 +44,8 @@
         {
           "type": "git",
           "url": "https://codeberg.org/lockedmutex/samaya.git",
-          "commit": "8c319ea54ff961e23f642fd6a9e945124fdbd001",
-          "tag": "1.2.0"
+          "commit": "ed49ed1bd5859cf6abfd1323d83e1574f66f6a20",
+          "tag": "1.2.1"
         }
       ]
     }
